@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__filesystem__directory_tree",
+      "mcp__filesystem__list_directory",
+      "mcp__filesystem__read_multiple_files",
+      "Bash(npm run dev:*)",
+      "Bash(netstat:*)",
+      "Bash(node_modules/.bin/next dev)",
+      "Bash(node --version:*)",
+      "Bash(npm:*)",
+      "Bash(cmd /c \"node --version && npm --version\")",
+      "Bash(cmd /c \"node --version\")",
+      "Bash(cmd /c \"cd C:\\\\Users\\\\z7824\\\\Desktop\\\\real-estate-project\\\\real-estate-simulator && npm run dev\")",
+      "Bash(cmd /c \"where node & where npm\")",
+      "Bash(cmd /c \"\"\"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\"\" --version\")",
+      "Bash(cmd /c \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd --version\")",
+      "mcp__filesystem__read_text_file",
+      "Bash(ipconfig:*)",
+      "Bash(findstr:*)",
+      "Bash(netsh advfirewall firewall add rule:*)",
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python3:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python:*)",
+      "Bash(npx ts-node:*)",
+      "Bash(cmd /c \"cd C:\\\\Users\\\\z7824\\\\Desktop\\\\real-estate-project\\\\real-estate-simulator && npm install recharts\")",
+      "Bash(python3:*)",
+      "mcp__filesystem__write_file",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

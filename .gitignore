@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 민감 데이터
+*.json.bak
+supabase_result.txt
+
+# Node.js / Next.js
+real-estate-simulator/node_modules/
+real-estate-simulator/.next/
+real-estate-simulator/out/
+real-estate-simulator/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+nul
