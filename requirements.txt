@@ -1,0 +1,4 @@
+requests
+xmltodict
+supabase
+python-dateutil
